@@ -1,0 +1,6 @@
+{
+  "name": "Rohi Photography",
+  "description": "Luxurious, clean, and minimalist responsive photography portfolio and booking management app for Rohi Photography, Lucknow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
